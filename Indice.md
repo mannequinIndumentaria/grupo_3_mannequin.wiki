@@ -1,1 +1,2 @@
 1. [Inicializar proyecto](https://github.com/mannequinIndumentaria/grupo_3_mannequin/wiki/Inicializar-proyecto)
+2. [Crear nueva vista](https://github.com/mannequinIndumentaria/grupo_3_mannequin/wiki/Crear-nueva-vista)
