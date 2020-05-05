@@ -13,3 +13,8 @@
 
 ### Iniciar el servidor
 1. `npm start`
+
+### Links de interes
+* [Express generator](https://expressjs.com/es/starter/generator.html)
+* [EJS](https://www.npmjs.com/package/ejs)
+* [NPM init](https://docs.npmjs.com/cli/init)
