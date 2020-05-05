@@ -1,1 +1,1 @@
-[Inicializar proyecto](https://github.com/mannequinIndumentaria/grupo_3_mannequin/wiki/Inicializar-proyecto)
+1. [Inicializar proyecto](https://github.com/mannequinIndumentaria/grupo_3_mannequin/wiki/Inicializar-proyecto)
