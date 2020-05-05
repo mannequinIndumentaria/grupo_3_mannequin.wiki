@@ -9,7 +9,9 @@
 ```
 var express = require('express');
 var router = express.Router();
+
 const detalleProductoController = require('../controllers/detalleProductoController')
+// Sintax: router.get(url, controller)
 router.get('/', detalleProductoController.productos);
 module.exports = router;
 ```
@@ -18,14 +20,16 @@ module.exports = router;
 * _Agrega las siguientes lineas a app.js que se encuentra en la carpeta raiz._
 ```
 var detalleProductoRouter = require('./routes/detalleProducto');
+// Sintax: app.use(url,router)
 app.use('/producto', detalleProductoRouter);
 ```
 
-### Crear un Contolador para la nueva vista en la carpeta _controllers_
+4. ### Crear un Contolador para la nueva vista en la carpeta _controllers_
 * Crear archivo _detalleProductoController.js_ con la siguiente estructura
 ```
 const indexController = {
   producto: (req,res) => {
+    // Sintax: res.render(view,params) 
     res.render('detalleProducto');
   }
 };
