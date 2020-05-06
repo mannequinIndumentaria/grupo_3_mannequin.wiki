@@ -10,7 +10,7 @@ Util para recorrer elementos de arreglos y aplicarles una función.
 `for (var variable of array) {/* detalle de función invocando a variable*/}`
 
 
-## For Each
+## forEach
 Permite aplicar una función previamente definida a cada elemento de un arreglo
 
 `array.forEach(aFunction);`
