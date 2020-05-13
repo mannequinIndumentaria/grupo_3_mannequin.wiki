@@ -5,7 +5,7 @@ Para métodos PUT y DELETE previamente se tiene que instalar method-override
 `npm install method-override --save`
 
 ## Aplicación
-En el app.js agregar:
+En el app.js agregar:  
 `const methodOverride = require('method-override');  
 app.use(methodOverride('_method'));`
 
