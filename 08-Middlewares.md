@@ -1,6 +1,6 @@
 # Incialización de Middleware
 ```
-middleware = require ('dirección de archivo de middleware)'
+middleware = require ('../middlewares/middleware')
 ```
 En la ruta se deberá pasar como segundo parámetro la variable definida como middleware.
 
