@@ -17,7 +17,7 @@ Permite aplicar una función previamente definida a cada elemento de un arreglo.
 ```
 array.forEach(aFunction);
 function aFunction(item){/* detalle de la función a realizar sobre cada elemento*/};
-
+```
 # Métodos de Arrays
 ## .map()
 Devuelve un nuevo array con elementos modificados acorde a una función.
