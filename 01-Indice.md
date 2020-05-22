@@ -4,3 +4,4 @@
 4. [Ayuda memoria HTTP](https://github.com/mannequinIndumentaria/grupo_3_mannequin/wiki/05-Ayuda-Memoria-HTTP)
 5. [Hashing](https://github.com/mannequinIndumentaria/grupo_3_mannequin/wiki/06-Hashing)
 6. [Subir Archivo Web](https://github.com/mannequinIndumentaria/grupo_3_mannequin/wiki/07-Subir-archivo-a-la-web)
+7. [Middlewares](https://github.com/mannequinIndumentaria/grupo_3_mannequin/wiki/08-Middlewares)
