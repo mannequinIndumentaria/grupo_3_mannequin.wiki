@@ -1,3 +1,6 @@
 1. [Inicializar proyecto](https://github.com/mannequinIndumentaria/grupo_3_mannequin/wiki/02-Inicializar-proyecto)
 2. [Crear nueva vista](https://github.com/mannequinIndumentaria/grupo_3_mannequin/wiki/03-Crear-nueva-vista)
 3. [Ayuda de memoria JS](https://github.com/mannequinIndumentaria/grupo_3_mannequin/wiki/04-Ayuda-memoria-JS)
+4. [Ayuda memoria HTTP](https://github.com/mannequinIndumentaria/grupo_3_mannequin/wiki/05-Ayuda-Memoria-HTTP)
+5. [Hashing](https://github.com/mannequinIndumentaria/grupo_3_mannequin/wiki/06-Hashing)
+6. [Subir Archivo Web](https://github.com/mannequinIndumentaria/grupo_3_mannequin/wiki/07-Subir-archivo-a-la-web)
