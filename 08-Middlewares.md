@@ -16,7 +16,7 @@ let {check, validationResult, body } = require ('express-validator')
 ```
 Luego al invocar la ruta se deberá expresar:
 ```
-router.get('/ruta', middleware,[`
+router.get('/ruta', middleware,[
 check('campo1'),
 check('campo2')
 ], controlador.metodo);
