@@ -8,7 +8,7 @@ npm install --save mysql2
 Crear el archvio ".sequelizerc"
 
 Copiar el siguiente contenido dentro del archivo
-
+```
 const path = require('path')
 module.exports = {
  config: path.resolve('./database/config', 'config.js'),
@@ -16,4 +16,4 @@ module.exports = {
  'seeders-path': path.resolve('./database/seeders'),
  'migrations-path': path.resolve('./database/migrations'),
 }
-
+```
