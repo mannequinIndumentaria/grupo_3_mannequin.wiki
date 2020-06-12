@@ -22,3 +22,9 @@ Ejecutar
 ```
 sequelize init
 ```
+
+Ingresar a database\config\config.js y agregar en el principio 
+```
+module.exports =
+```
+Reemplazar el nombre de la base 
