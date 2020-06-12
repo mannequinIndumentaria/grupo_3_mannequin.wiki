@@ -1,9 +1,7 @@
 Con el proyecto inicializado ejecutar
 ```
 npm install -g sequelize-cli sequelize
-```
 npm install --save sequelize
-```
 npm install --save mysql2
 
 Crear el archvio ".sequelizerc"
