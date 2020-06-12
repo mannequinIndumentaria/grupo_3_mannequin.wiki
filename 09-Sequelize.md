@@ -17,3 +17,8 @@ module.exports = {
  'migrations-path': path.resolve('./database/migrations'),
 }
 ```
+
+Ejecutar 
+```
+sequelize init
+```
