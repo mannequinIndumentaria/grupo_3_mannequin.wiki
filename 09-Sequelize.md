@@ -1,11 +1,15 @@
 Con el proyecto inicializado ejecutar
+```
 npm install -g sequelize-cli sequelize
+```
 npm install --save sequelize
+```
 npm install --save mysql2
 
 Crear el archvio ".sequelizerc"
+```
 Copiar el siguiente contenido dentro del archivo
-
+```
 const path = require('path')
 module.exports = {
  config: path.resolve('./database/config', 'config.js'),
