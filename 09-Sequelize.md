@@ -1,13 +1,14 @@
-Con el proyecto inicializado ejecutar
+Con el proyecto inicializado con ejs:
+1. Ejecutar
 ```
 npm install -g sequelize-cli sequelize
 npm install --save sequelize
 npm install --save mysql2
 ```
 
-Crear el archvio ".sequelizerc"
+2. Crear el archvio ".sequelizerc"
 
-Copiar el siguiente contenido dentro del archivo
+3. Copiar el siguiente contenido dentro del archivo
 ```
 const path = require('path')
 module.exports = {
@@ -18,13 +19,13 @@ module.exports = {
 }
 ```
 
-Ejecutar 
+4. Ejecutar 
 ```
 sequelize init
 ```
 
-Ingresar a database\config\config.js y agregar en el principio 
+5. Ingresar a database\config\config.js y agregar en el principio 
 ```
-module.exports =
+module.exports = 
 ```
-Reemplazar el nombre de la base 
+Reemplazar el nombre de la base en el parámetro "database" por la correspondiente, ej: "movies_db"
